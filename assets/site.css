@@ -134,6 +134,10 @@ section { padding: clamp(72px, 12vw, 140px) 0; }
 .contact-list span { display: block; color: var(--muted); font-size: 14px; }
 .contact-list a, .contact-list address { color: var(--text); font-style: normal; font-size: 18px; word-break: break-word; }
 @media (max-width: 400px) { .contact-list a, .contact-list address { font-size: 16px; } .contact-list li { padding: 18px; gap: 14px; } }
+.contact-mini { padding: 0 0 56px; text-align: center; color: var(--muted); font-size: 15px; }
+.contact-mini p { margin: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 12px; }
+.contact-mini a { color: var(--muted); }
+.contact-mini a:hover { color: var(--text); }
 .legal-note { margin-top: 22px; color: var(--muted); font-size: 15px; }
 
 /* ---------- screenshots ---------- */
